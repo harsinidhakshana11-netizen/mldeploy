@@ -3,5 +3,5 @@ Flask
 gunicorn
 joblib
 pandas
-scikit-learn
 numpy
+scikit-learn==1.6.1
